@@ -41,7 +41,7 @@ wget
 
 Even using wget its a one line effort.
 
-    wget --no-check-certificate -q -O - https://github.com/nvie/gitflow/raw/develop/contrib/gitflow-installer.sh | sudo bash
+    wget --no-check-certificate -q -O - https://github.com/tiago-pullup/gitflow/raw/develop/contrib/gitflow-installer.sh | sudo bash
 
 curl
 ========
