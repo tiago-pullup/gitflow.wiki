@@ -10,7 +10,7 @@ For Windows users who wish to use the automated install, it is suggested that yo
 first to install tools like `git`, `util-linux` and `wget` (with those three being packages that can be selected
 during installation). Then simply run this command from a Cygwin shell in your `$HOME`:
 
-	$ wget -q -O - --no-check-certificate https://github.com/nvie/gitflow/raw/develop/contrib/gitflow-installer.sh | bash
+	$ wget -q -O - --no-check-certificate https://github.com/tiago-pullup/gitflow/raw/develop/contrib/gitflow-installer.sh | bash
 
 If you are on a restricted user account, you can switch the installation location with the INSTALL_PREFIX environment variable:
 
@@ -36,7 +36,7 @@ Download and install `getopt.exe` from the [util-linux package](http://gnuwin32.
 
 Clone the git-flow sources from GitHub:
 
-	$ git clone --recursive git://github.com/nvie/gitflow.git
+	$ git clone --recursive git://github.com/tiago-pullup/gitflow.git
 	$ cd gitflow
 
 NB. if you have to access Git over https, run this command to automatically convert the Git url (including for the submodule).
@@ -69,6 +69,7 @@ If the path contains the spaces then enclose them into double quotes. **/C/Progr
               hotfix    Manage your hotfix branches.
               support   Manage your support branches.
               version   Shows version information.
+              keep      Defaults keep branchs.
 
           Try 'git flow <subcommand> help' for details. 
 
